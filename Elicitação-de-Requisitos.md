@@ -9,8 +9,6 @@ Funcionalidades requeridas pelo cliente:
 
 3: Função despertador;
 
-4: Apresentar funções meteorológicas;
+4: Apresentar IMC;
 
-5: Cronometro;
 
-6: Receber Notificações de redes sociais.
